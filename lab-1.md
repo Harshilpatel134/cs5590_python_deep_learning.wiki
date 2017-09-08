@@ -19,19 +19,19 @@ In this task i am reading the file(input.txt) data and putting each word of the 
 ### task 1 output.txt
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab1/document/output%20file.PNG)
 ***
-###Task 2
+### Task 2
 In this i am first converting string to lower than running a for loop on A to Z and checking it is in the string or not.if not found it do not contain all the a-z.
-###Task 2 code
+### Task 2 code
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab1/document/task2.PNG)
 ***
-###Task 2 output
+### Task 2 output
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab1/document/task2_output_w.PNG)
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab1/document/task2_output_wr.PNG)
 ***
-###Task 3
+### Task 3
 In this task i am not considering 700 and 1700 in the loop.I am just check if the number is divisible by 5 and 2 if it is it is stored in list. 
-###Task 3 code
+### Task 3 code
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab1/document/task3.PNG)
 ***
-###Task 3 output
+### Task 3 output
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab1/document/task3_output.PNG)
