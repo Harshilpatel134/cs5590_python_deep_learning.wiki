@@ -1,6 +1,5 @@
-<h1>lab 1</h1><br>
+<h1>lab 1</h1>
 [Document](https://github.com/Harshilpatel134/cs5590_python_deep_learning/tree/master/lab1/document)
-<br>
 [source](https://github.com/Harshilpatel134/cs5590_python_deep_learning/tree/master/lab1/source)
 <br>
 <h2>Task 1</h2>
