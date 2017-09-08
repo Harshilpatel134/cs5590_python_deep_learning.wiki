@@ -4,7 +4,7 @@
 <br>
 ### char freq.
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/ICE1/Document/Char_freq.PNG)
-![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/ICE1/Document/Char_freq_output.PNG)
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/ICE1/Document/char_freq_output.PNG)
 ### digit char count
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/ICE1/Document/digit_char_count.PNG)
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/ICE1/Document/digit_char_count_output.PNG)
