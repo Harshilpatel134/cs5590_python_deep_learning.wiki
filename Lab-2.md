@@ -16,6 +16,6 @@ Due to length of code i am placing link to [code](https://github.com/Harshilpate
 # output
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Document/task3_output.PNG)
 # task 4
-[code](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Scource/task4.py)
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Document/task4_code.PNG)
 # output
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Document/task4_output.PNG)
