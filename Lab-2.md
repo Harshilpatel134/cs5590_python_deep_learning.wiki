@@ -12,10 +12,10 @@
 # output
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Document/task2_output.PNG)
 # task 3
-Due to length of code i am placing link to code in github
+Due to length of code i am placing link to [code](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Scource/task3.py) in github
 # output
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Document/task3_output.PNG)
 # task 4
-code
+[code](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Scource/task4.py)
 # output
-https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Document/task4_output.PNG
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/lab%202/Document/task4_output.PNG)
