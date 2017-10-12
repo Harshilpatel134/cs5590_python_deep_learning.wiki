@@ -5,6 +5,9 @@
 <br>
 # task 1 code
 ***
+i am just using the code given in source code for class 5 and changing the dataset to Nasqade stock market and changing some part of logic to retire the prediction.
+it will predict stock open price based upon given data (2017/10/11) 20171011 to this format.
+[CODE_TASK1](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/Lab3/Scource/lab3/task1.py)
 # task 1 ouptut
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/Lab3/Document/task1_output.PNG)
 #task 2
