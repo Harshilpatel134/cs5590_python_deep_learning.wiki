@@ -15,6 +15,7 @@ it will predict stock open price based upon given data (2017/10/11) 20171011 to 
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/Lab3/Document/task2.PNG)
 # task 3
 ***
+In this i am using two different kernel 1.linear 2.RBF and by changing the kernel there can be change in the accuracy of the model.
 ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/Lab3/Document/task3.PNG)
 # task 4
 ***
