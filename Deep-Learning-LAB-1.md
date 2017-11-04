@@ -2,6 +2,21 @@
 <br>
 [Scource](https://github.com/Harshilpatel134/cs5590_python_deep_learning/tree/master/DL_LAB_1/Scource)
 ***
+ this program is to train the machine so it can identify the hand written number(single digits)
+i am using logistic regression on MNIST dataset using tensorflow.
+***
+[code](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_1/Scource/labt1.py)
+***
+***
+## data initialization
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_1/Document/data.PNG)
+## output
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_1/Document/ouput.PNG)
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_1/Document/acu.PNG)
+## tensorborad graph
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_1/Document/graph.PNG)
+
+***
 Introduction
 
 Logistic regression on MNIST dataset using tensorflow. MNIST dataset contain handwritten number. we will use logistic regression on this dataset to train the machine and then predict the output with test data. here the data will be image of size 28*28 which is converted into gray scale. we are using small size image as we will have the data which is important to train machine as well as we will reduce the time required to train the machine.
