@@ -1,8 +1,8 @@
 # Task:
 
-Show the graph in Tensorboard
-Show the embedding result in Tensorboard
-Change some parameters like Learning Rate then see the change in Loss
+Show the graph in Tensorboard <br>
+Show the embedding result in Tensorboard <br>
+Change some parameters like Learning Rate then see the change in Loss <br>
 Screenshots:
 
 # Graph:
