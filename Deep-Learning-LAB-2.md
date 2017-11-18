@@ -1,5 +1,6 @@
 # ASSIGNMENT 2
-
+[Document](https://github.com/Harshilpatel134/cs5590_python_deep_learning/tree/master/DL_LAB_2/Document) <br>
+[Scource](https://github.com/Harshilpatel134/cs5590_python_deep_learning/tree/master/DL_LAB_2/Scource/lab2)
 # Task:
  
 Implement the Text classification with CNN model with new data 
@@ -60,9 +61,16 @@ tf.flags.DEFINE_string("travel_data_file", "./data/travel.txt", "Data source for
 # calling data helper:
 x_text, y = data_helpers.load_data_and_labels(FLAGS.art_data_file, FLAGS.politics_data_file,FLAGS.sport_data_file,FLAGS.tech_data_file,FLAGS.travel_data_file)
 
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_2/Document/datafile.PNG)
 # output:
- 
-
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_2/Document/output.PNG)
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_2/Document/output2.PNG)
+# Tensorborad
+as i am using only 5 value in each data set. so, chart look like this.if i use more value like 10000 than i can get a better chart
+***
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_2/Document/tensorborad.PNG)
+# Graph
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_2/Document/graph.PNG)
 
  
 
