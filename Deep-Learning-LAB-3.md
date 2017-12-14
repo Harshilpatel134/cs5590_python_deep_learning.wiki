@@ -2,16 +2,17 @@
 
 
 # Introduction
-In this assignment we have to we have to make text classification using three different models </br>
-•	CNN
-•	RNN
-•	LSTM
-And make there comparison how well they are performing.
-CNN
+
+In this assignment we have to we have to make text classification using three different models <br>
+•	CNN <br>
+•	RNN <br>
+•	LSTM <br>
+And make there comparison how well they are performing. <br>
+## CNN
 CNN where the breakthrough product in image processing. but now a day we are applying it on NLP (Natural Language Processing) also and are able to get interesting results.
-RNN
+## RNN
 RECURRENT NEURAL NETWORKS are popular for there great result with NLP(Natural Language Processing).RNN make use of sequential information in the text. 
-LSTM
+## LSTM
 LSTM can be consider a special form of recurrent neural network.
 
 # Objective
