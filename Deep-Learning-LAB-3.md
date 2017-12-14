@@ -52,7 +52,7 @@ In this assignment I have used 5 different class to classify text they are as fo
 •	Tech <br>
 •	Travel <br>
 
-  
+  ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_3/Document/datafile.PNG)
 
 
 
@@ -66,8 +66,12 @@ In this assignment I have used 5 different class to classify text they are as fo
 
 As I am using less no. of data in data set. My model accuracy will be not good. <br>
 
- 
- 
+ ## CNN-RNN code
+ ![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_3/Document/rnncode.PNG)
+## output
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_3/Document/rnnoutputfinal.PNG)
+## Graph
+![](https://github.com/Harshilpatel134/cs5590_python_deep_learning/blob/master/DL_LAB_3/Document/graph.PNG)
 
 
 
