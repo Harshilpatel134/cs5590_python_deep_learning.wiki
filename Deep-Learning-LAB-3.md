@@ -2,7 +2,7 @@
 
 
 # Introduction
-In this assignment we have to we have to make text classification using three different models
+In this assignment we have to we have to make text classification using three different models<br>
 •	CNN
 •	RNN
 •	LSTM
